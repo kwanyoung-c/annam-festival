@@ -1392,7 +1392,7 @@
           { x: 530, y: 114, w: 56, h: 54, room: '2-3', club: '엔지', boothId: 17, type: 'booth' },
           { x: 586, y: 114, w: 62, h: 54, label: '2학년\n교무실', type: 'normal' },
           { x: 688, y: 114, w: 64, h: 54, label: '2-2', type: 'normal' },
-          { x: 752, y: 114, w: 144, h: 54, room: '2-1', club: '독서토론·사격부A', boothId: 16, type: 'booth' },
+          { x: 752, y: 114, w: 144, h: 54, room: '2-1', club: '스포츠인문사회독서토론\n& 사격부A', boothId: 16, type: 'booth' },
           { x: 714, y: 174, w: 84, h: 44, label: '화장실', type: 'facility' },
           { x: 648, y: 244, w: 68, h: 64, label: '면학실1', type: 'normal' },
           { x: 716, y: 244, w: 68, h: 64, label: '면학실2', type: 'normal' },
@@ -1597,8 +1597,15 @@
 
         if (isBooth) {
           const clubCls = 'fp-text-club' + (isVisited ? ' visited' : '') + (isHighlighted ? ' highlighted' : '');
-          roomsSvg += `<text x="${cx}" y="${cy - 5}" class="fp-text-room">${r.room}</text>`;
-          roomsSvg += `<text x="${cx}" y="${cy + 12}" class="${clubCls}">${r.club}</text>`;
+          const clubLines = (r.club || '').split('\n');
+          if (clubLines.length === 1) {
+            roomsSvg += `<text x="${cx}" y="${cy - 5}" class="fp-text-room">${r.room}</text>`;
+            roomsSvg += `<text x="${cx}" y="${cy + 12}" class="${clubCls}">${clubLines[0]}</text>`;
+          } else {
+            roomsSvg += `<text x="${cx}" y="${cy - 12}" class="fp-text-room" style="font-size:9.6px;">${r.room}</text>`;
+            roomsSvg += `<text x="${cx}" y="${cy + 3}" class="${clubCls}" style="font-size:10.4px;">${clubLines[0]}</text>`;
+            roomsSvg += `<text x="${cx}" y="${cy + 17}" class="${clubCls}" style="font-size:10.4px;">${clubLines[1]}</text>`;
+          }
           if (isVisited && !isHighlighted) {
             roomsSvg += `<circle cx="${r.x + r.w - 9}" cy="${r.y + 9}" r="6" fill="#10b981" />`;
             roomsSvg += `<text x="${r.x + r.w - 9}" y="${r.y + 12.5}" font-size="8.5" font-weight="800" fill="#fff" text-anchor="middle">✓</text>`;
@@ -1646,7 +1653,7 @@
       let spotlightSvg = '';
       const tipPositions = highlightedRooms.map(r => {
         const cx = r.x + r.w / 2;
-        const tipText = `[${r.room}] ${r.club}`;
+        const tipText = `[${r.room}] ${(r.club || '').replace(/\n/g, ' ')}`;
         const tipW = Math.max(114, estimateTextWidth(tipText, 11) + 22);
         let tipX = Math.max(10, Math.min(950 - tipW, cx - tipW / 2));
         let tipY = Math.max(4, r.y - 54);

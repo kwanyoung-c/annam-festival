@@ -1,0 +1,2080 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>제21회 안남고 꿈·끼 발표회 안내</title>
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    :root {
+      --bg: #f3f4f8;
+      --surface: #ffffff;
+      --surface-soft: #fafbfe;
+      --indigo-950: #1b1847;
+      --indigo-900: #26235e;
+      --indigo-800: #312e81;
+      --indigo-700: #3730a3;
+      --indigo-100: #eef2ff;
+      --indigo-200: #d4dcf9;
+      --gold: #fbbf24;
+      --gold-soft: #fef3c7;
+      --gold-text: #92400e;
+      --coral: #f43f5e;
+      --coral-dark: #e11d48;
+      --coral-soft: #fff1f2;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --rose-900: #9d174d;
+      --rose-soft: #fdf2f8;
+      --text: #0f172a;
+      --text-sub: #475569;
+      --text-muted: #64748b;
+      --border: #e5e7eb;
+      --border-soft: #eceef4;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 8px 24px rgba(30, 27, 75, 0.10);
+      --shadow-lg: 0 18px 44px rgba(15, 23, 42, 0.18);
+      --radius-sm: 10px;
+      --radius-md: 14px;
+      --radius-lg: 18px;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0;
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    /* ===== HEADER (PC Preview Style) ===== */
+    .app-header {
+      background: linear-gradient(120deg, #272462 0%, #201c52 55%, #1d1a4b 100%);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .app-header::after {
+      content: '';
+      position: absolute;
+      width: 340px; height: 340px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.22), transparent 70%);
+      top: -150px; right: -80px;
+      pointer-events: none;
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      position: relative;
+      z-index: 1;
+    }
+    .header-left { min-width: 0; }
+    .header-title {
+      margin: 0;
+      font-size: 29px;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+    .header-title .accent-gold { color: var(--gold); }
+    .header-info {
+      margin-top: 8px;
+      font-size: 13.5px;
+      color: #cbd5e1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+      font-weight: 500;
+    }
+    .header-info span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Top Navigation Pill Container (Right side on PC, full-width below title on Mobile) */
+    .header-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 14px;
+      padding: 5px;
+      flex-shrink: 0;
+      backdrop-filter: blur(8px);
+    }
+    .nav-btn {
+      border: none;
+      background: transparent;
+      color: rgba(241, 245, 249, 0.9);
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+      transition: all 0.18s ease;
+    }
+    .nav-btn:hover:not(.active) {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+    }
+    .nav-btn.active {
+      background: #ffffff;
+      color: var(--indigo-950);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
+    }
+
+    /* ===== MAIN LAYOUT ===== */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px 24px 28px;
+    }
+
+    /* Tab Panels */
+    .tab-panel { display: none; animation: fadeIn 0.2s ease; }
+    .tab-panel.active { display: block; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== TAB 1: SCHEDULE ===== */
+    /* Grouped Schedule Cards */
+    .schedule-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      overflow: hidden;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .schedule-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 18px;
+      background: var(--surface-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .sc-head-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+    .part-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 7px;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #fff;
+      white-space: nowrap;
+    }
+    .part-badge.p1 { background: var(--indigo-700); }
+    .part-badge.lunch { background: #d97706; }
+    .part-badge.p2 { background: var(--rose-900); }
+    .sc-head-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .sc-head-loc {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--indigo-700);
+      white-space: nowrap;
+    }
+    .schedule-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 10px 18px;
+      border-bottom: 1px solid #f1f5f9;
+      transition: background 0.15s;
+    }
+    .schedule-row:last-child { border-bottom: none; }
+    .schedule-row.main-event {
+      background: #f8f9ff;
+      border-left: 4px solid var(--indigo-700);
+      padding-left: 14px;
+    }
+    .schedule-row.main-event-p2 {
+      background: #fdf6f9;
+      border-left: 4px solid var(--rose-900);
+      padding-left: 14px;
+    }
+    .time-pill {
+      min-width: 118px;
+      text-align: center;
+      background: #f1f5f9;
+      color: #1e293b;
+      padding: 6px 10px;
+      border-radius: 9px;
+      font-size: 12.5px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .schedule-row.main-event .time-pill { background: #e0e7ff; color: var(--indigo-800); }
+    .schedule-row.main-event-p2 .time-pill { background: #fce7f3; color: var(--rose-900); }
+    .row-body { min-width: 0; }
+    .row-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.35;
+      word-break: keep-all;
+    }
+
+    /* Generic Card */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .card-title {
+      margin: 0 0 14px;
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--indigo-950);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* ===== TAB 2: BOOTHS ===== */
+    .stamp-bar-card {
+      background: linear-gradient(135deg, #eef2ff 0%, #ecfdf5 100%);
+      border: 1px solid #c7d2fe;
+      border-radius: 16px;
+      padding: 14px 18px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .stamp-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--indigo-950);
+      margin-bottom: 8px;
+    }
+    .stamp-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .stamp-reset-btn {
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: var(--text-sub);
+      border-radius: 8px;
+      padding: 3px 9px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .stamp-reset-btn.confirm {
+      background: var(--coral);
+      border-color: var(--coral);
+      color: #fff;
+    }
+    .progress-track {
+      height: 9px;
+      background: rgba(49, 46, 129, 0.12);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--indigo-700) 0%, #10b981 100%);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    .booth-toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .search-box { position: relative; }
+    .search-input {
+      width: 100%;
+      padding: 12px 14px 12px 40px;
+      border: 1px solid #d5dbe6;
+      border-radius: 12px;
+      font-size: 14px;
+      background: var(--surface);
+      outline: none;
+      font-family: inherit;
+      color: var(--text);
+    }
+    .search-input:focus {
+      border-color: var(--indigo-700);
+      box-shadow: 0 0 0 3px rgba(55, 48, 163, 0.12);
+    }
+    .search-icon {
+      position: absolute;
+      left: 13px; top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    .chip-row {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+    .chip-row::-webkit-scrollbar { display: none; }
+    .chip {
+      border: 1px solid #d9dee8;
+      background: var(--surface);
+      color: var(--text-sub);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+      transition: all 0.15s;
+    }
+    .chip.active {
+      background: var(--indigo-900);
+      border-color: var(--indigo-900);
+      color: #fff;
+    }
+
+    .booth-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 14px;
+    }
+    .booth-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s, box-shadow 0.2s, transform 0.15s;
+    }
+    .booth-card:hover {
+      border-color: #c7d2fe;
+      box-shadow: 0 6px 18px rgba(30, 27, 75, 0.08);
+    }
+    .booth-card.visited {
+      border-color: #6ee7b7;
+      background: #f9fefc;
+    }
+    .booth-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .booth-badges { display: flex; flex-wrap: wrap; gap: 5px; }
+    .floor-tag {
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 7px;
+      background: var(--indigo-100);
+      color: var(--indigo-700);
+    }
+    .room-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 7px;
+      background: #f1f5f9;
+      color: #334155;
+    }
+    .booth-num {
+      font-size: 12px;
+      font-weight: 700;
+      color: #94a3b8;
+    }
+    .booth-name {
+      margin: 2px 0 6px;
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text);
+      word-break: keep-all;
+    }
+    .booth-topic {
+      font-size: 13.5px;
+      color: var(--text-sub);
+      margin-bottom: 14px;
+      word-break: keep-all;
+    }
+    .booth-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: auto;
+    }
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      font-family: inherit;
+      transition: all 0.15s;
+    }
+    .btn-map {
+      flex: 1;
+      background: var(--indigo-100);
+      color: var(--indigo-800);
+    }
+    .btn-map:hover { background: #e0e7ff; }
+    .btn-stamp {
+      flex: 1;
+      background: #f1f5f9;
+      color: #334155;
+    }
+    .btn-stamp:hover { background: #e2e8f0; }
+    .btn-stamp.done {
+      background: var(--emerald);
+      color: #fff;
+    }
+
+    .inline-note {
+      margin-top: 14px;
+      background: var(--surface);
+      border: 1px dashed #cbd5e1;
+      border-radius: 12px;
+      padding: 11px 15px;
+      font-size: 13px;
+      color: var(--text-sub);
+    }
+
+    /* ===== TAB 3: FLOOR MAP & SVG ===== */
+    .map-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .floor-tabs {
+      display: flex;
+      gap: 6px;
+    }
+    .floor-tab {
+      border: 1px solid #d9dee8;
+      background: var(--surface);
+      color: var(--text-sub);
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 800;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s;
+    }
+    .floor-tab.active {
+      background: var(--indigo-900);
+      border-color: var(--indigo-900);
+      color: #fff;
+    }
+    .map-right-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .quick-select {
+      padding: 7px 10px;
+      border: 1px solid #d5dbe6;
+      border-radius: 9px;
+      font-size: 12.5px;
+      font-weight: 700;
+      background: #fff;
+      color: var(--text);
+      font-family: inherit;
+      max-width: 210px;
+    }
+    .zoom-group {
+      display: inline-flex;
+      gap: 3px;
+      background: #f1f5f9;
+      padding: 3px;
+      border-radius: 9px;
+    }
+    .zoom-btn {
+      border: none;
+      background: transparent;
+      padding: 5px 10px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-sub);
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .zoom-btn.active {
+      background: #fff;
+      color: var(--indigo-900);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    .svg-viewport {
+      width: 100%;
+      overflow-x: auto;
+      overflow-y: hidden;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 10px;
+      -webkit-overflow-scrolling: touch;
+      position: relative;
+    }
+    .svg-inner {
+      min-width: 820px;
+      width: 100%;
+      transition: width 0.25s ease;
+      margin: 0 auto;
+    }
+    .svg-inner.zoomed {
+      width: 1180px;
+      min-width: 1180px;
+    }
+
+    .fp-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      user-select: none;
+    }
+    .fp-corridor { fill: #edf1f8; stroke: #cbd5e1; stroke-width: 1.5; }
+    .fp-room-normal { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.3; }
+    .fp-room-facility { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1.2; }
+    .fp-room-booth {
+      fill: #eef2ff;
+      stroke: #4f46e5;
+      stroke-width: 1.8;
+      cursor: pointer;
+      transition: fill 0.18s, stroke 0.18s;
+    }
+    .fp-room-booth:hover { fill: #e0e7ff; stroke: #312e81; }
+    .fp-room-booth.visited { fill: #ecfdf5; stroke: #10b981; }
+    .fp-room-booth.highlighted {
+      fill: #fff1f2;
+      stroke: #f43f5e;
+      stroke-width: 3.2;
+      filter: url(#coralGlow);
+    }
+    .fp-text-room {
+      font-size: 10.2px;
+      font-weight: 700;
+      fill: #475569;
+      text-anchor: middle;
+      pointer-events: none;
+    }
+    .fp-text-club {
+      font-size: 11.2px;
+      font-weight: 800;
+      fill: #312e81;
+      text-anchor: middle;
+      pointer-events: none;
+    }
+    .fp-text-club.visited { fill: #047857; }
+    .fp-text-club.highlighted { fill: #e11d48; }
+    .fp-text-facility {
+      font-size: 10px;
+      font-weight: 600;
+      fill: #64748b;
+      text-anchor: middle;
+      pointer-events: none;
+    }
+    .fp-stairs { fill: #e2e8f0; stroke: #94a3b8; stroke-width: 1; }
+
+    /* Wayfinding Spotlight */
+    @keyframes radarPulse {
+      0% { r: 8; opacity: 0.92; stroke-width: 3; }
+      100% { r: 36; opacity: 0; stroke-width: 1; }
+    }
+    @keyframes pinBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+    .spotlight-radar {
+      fill: rgba(244, 63, 94, 0.16);
+      stroke: #f43f5e;
+      animation: radarPulse 1.7s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+      pointer-events: none;
+    }
+    .spotlight-pin-group {
+      animation: pinBounce 1.1s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .map-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      font-size: 12.5px;
+      color: var(--text-sub);
+      margin-top: 12px;
+      align-items: center;
+    }
+    .legend-item { display: inline-flex; align-items: center; gap: 6px; }
+    .legend-box {
+      width: 13px; height: 13px;
+      border-radius: 4px;
+      display: inline-block;
+    }
+
+    .selected-booth-panel {
+      margin-top: 14px;
+      background: #fafbfe;
+      border: 1.5px solid #c7d2fe;
+      border-radius: 14px;
+      padding: 15px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .sbp-main { min-width: 220px; flex: 1; }
+    .sbp-name { font-size: 17px; font-weight: 800; color: var(--indigo-950); margin: 6px 0 3px; }
+    .sbp-topic { font-size: 13.5px; color: var(--text-sub); }
+
+    /* ===== MODAL ===== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(4px);
+      z-index: 200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-sheet {
+      background: var(--surface);
+      width: 100%;
+      max-width: 960px;
+      max-height: 92vh;
+      border-radius: 20px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      animation: popUp 0.2s ease;
+    }
+    @keyframes popUp {
+      from { opacity: 0; transform: scale(0.96) translateY(8px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .modal-header {
+      background: linear-gradient(120deg, #272462, #1e1b4b);
+      color: #fff;
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .modal-sub { font-size: 12px; font-weight: 700; color: var(--gold); }
+    .modal-title { font-size: 18px; font-weight: 800; margin: 2px 0 0; }
+    .modal-close {
+      border: none;
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      font-size: 17px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .modal-close:hover { background: rgba(255, 255, 255, 0.24); }
+    .modal-body {
+      padding: 16px 18px 20px;
+      overflow-y: auto;
+    }
+
+    /* ===== TAB: 2부 공연 순서 ===== */
+    .prog-header-bar {
+      background: linear-gradient(125deg, #272462 0%, #3b1d5e 60%, #701a4a 100%);
+      color: #fff;
+      border-radius: 16px;
+      padding: 16px 20px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      box-shadow: 0 6px 20px rgba(39, 36, 98, 0.16);
+    }
+    .prog-header-title {
+      font-size: 18px;
+      font-weight: 800;
+      margin: 0 0 3px;
+      letter-spacing: -0.02em;
+    }
+    .prog-header-sub {
+      font-size: 13px;
+      color: #e2e8f0;
+      margin: 0;
+    }
+    .prog-stat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .prog-stat-pill {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fef3c7;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .prog-list-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .prog-row {
+      display: grid;
+      grid-template-columns: 74px 1fr auto;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 18px;
+      border-bottom: 1px solid #f1f5f9;
+      transition: background 0.15s;
+    }
+    .prog-row:last-child { border-bottom: none; }
+    .prog-row:hover { background: #fafbfe; }
+
+    .prog-order-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+    }
+    .prog-num-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 24px;
+      padding: 0 8px;
+      border-radius: 8px;
+      background: var(--indigo-900);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+    .prog-time {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .prog-main-col { min-width: 0; }
+    .prog-top-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 3px;
+    }
+    .prog-cat-tag {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .prog-cat-band { background: #e0e7ff; color: #3730a3; }
+    .prog-cat-dance { background: #fce7f3; color: #9d174d; }
+    .prog-cat-vocal { background: #dcfce7; color: #166534; }
+    .prog-cat-special { background: #fef3c7; color: #92400e; }
+
+    .prog-team-name {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .prog-songs {
+      font-size: 13.5px;
+      color: var(--text-sub);
+      word-break: keep-all;
+      line-height: 1.4;
+    }
+
+    .prog-meta-col {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+      flex-wrap: wrap;
+      white-space: nowrap;
+    }
+    .prog-meta-chip {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 8px;
+      background: #f1f5f9;
+      color: #475569;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Special Event Rows (입장, 오프닝, 진행/행운권, 휴식, 클로징) */
+    .prog-special-row {
+      display: grid;
+      grid-template-columns: 74px 1fr auto;
+      align-items: center;
+      gap: 14px;
+      padding: 11px 18px;
+      border-bottom: 1px solid #eceef4;
+      background: #f8fafc;
+    }
+    .prog-special-row:last-child { border-bottom: none; }
+    .prog-special-row.lucky {
+      background: #fffbeb;
+      border-left: 4px solid #f59e0b;
+      padding-left: 14px;
+    }
+    .prog-special-row.breaktime {
+      background: #ecfdf5;
+      border-left: 4px solid #10b981;
+      padding-left: 14px;
+    }
+    .prog-special-row.ceremony {
+      background: #eef2ff;
+      border-left: 4px solid #4f46e5;
+      padding-left: 14px;
+    }
+    .prog-special-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 44px;
+      height: 24px;
+      padding: 0 7px;
+      border-radius: 8px;
+      font-size: 11.5px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .prog-special-row.lucky .prog-special-badge { background: #fef3c7; color: #92400e; }
+    .prog-special-row.breaktime .prog-special-badge { background: #d1fae5; color: #065f46; }
+    .prog-special-row.ceremony .prog-special-badge { background: #e0e7ff; color: #3730a3; }
+    .prog-special-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text);
+      word-break: keep-all;
+    }
+
+    /* ===== TAB 4: AUDITORIUM ===== */
+    .aud-stage { fill: #f3d5d8; stroke: #be123c; stroke-width: 1.6; }
+    .aud-block-2 { fill: #ffedd5; stroke: #ea580c; stroke-width: 1.5; }
+    .aud-block-1 { fill: #dbeafe; stroke: #2563eb; stroke-width: 1.5; }
+    .aud-teacher { fill: #dcfce7; stroke: #16a34a; stroke-width: 1.4; }
+
+    /* Footer */
+    .app-footer {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px 40px;
+    }
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+    .footer-emblem {
+      width: 28px;
+      height: 28px;
+      object-fit: contain;
+      flex-shrink: 0;
+      filter: drop-shadow(0 1px 2px rgba(15, 23, 42, 0.1));
+    }
+    .footer-school-name {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--indigo-950);
+      letter-spacing: -0.02em;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 880px) {
+      .header-inner {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 18px 16px 14px;
+        gap: 14px;
+      }
+      .header-title { font-size: 23px; }
+      .header-nav {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        padding: 4px;
+        gap: 3px;
+      }
+      .nav-btn {
+        padding: 9px 3px;
+        font-size: 12px;
+        text-align: center;
+        letter-spacing: -0.02em;
+      }
+      .container { padding: 14px 14px 24px; }
+      .booth-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 540px) {
+      .schedule-card-head { padding: 10px 14px; flex-wrap: wrap; }
+      .schedule-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+        padding: 10px 14px;
+      }
+      .schedule-row.main-event,
+      .schedule-row.main-event-p2 { padding-left: 10px; }
+      .time-pill { min-width: auto; font-size: 11.5px; padding: 4px 9px; }
+      .row-title { font-size: 14px; }
+      .app-footer { padding: 0 14px 30px; }
+      .footer-brand { padding-top: 18px; gap: 7px; }
+      .footer-emblem { width: 24px; height: 24px; }
+      .footer-school-name { font-size: 14px; }
+      .nav-btn { font-size: 10.8px; padding: 8px 1px; letter-spacing: -0.04em; }
+      .prog-row { grid-template-columns: 58px 1fr; gap: 6px 10px; padding: 11px 13px; }
+      .prog-meta-col { grid-column: 2; justify-content: flex-start; margin-top: 2px; }
+      .prog-special-row { grid-template-columns: 58px 1fr; gap: 6px 10px; padding: 10px 13px; }
+      .prog-special-row .prog-meta-col { grid-column: 2; justify-content: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <h1 class="header-title">제21회 안남고 <span class="accent-gold">꿈·끼</span> 발표회</h1>
+        <div class="header-info">
+          <span>📅 2026. 12. 24.(목) 08:40~15:20</span>
+          <span>📍 본관 2~5층 · 강당(한울마루)</span>
+        </div>
+      </div>
+
+      <nav class="header-nav" aria-label="주요 메뉴">
+        <button class="nav-btn active" data-tab="schedule">일정 안내</button>
+        <button class="nav-btn" data-tab="booths">동아리 부스</button>
+        <button class="nav-btn" data-tab="floormap">층별 배치도</button>
+        <button class="nav-btn" data-tab="program">공연 순서</button>
+        <button class="nav-btn" data-tab="auditorium">강당 배치도</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: 일정 안내 -->
+    <section class="tab-panel active" id="tab-schedule">
+      <div id="scheduleGroups"></div>
+    </section>
+
+    <!-- TAB 2: 동아리 부스 -->
+    <section class="tab-panel" id="tab-booths">
+      <div class="stamp-bar-card">
+        <div class="stamp-top">
+          <span>🏅 나의 부스 방문 스탬프</span>
+          <div class="stamp-right">
+            <span id="stampCountText">0 / 23 방문</span>
+            <button class="stamp-reset-btn" id="stampResetBtn" type="button">초기화</button>
+          </div>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="stampProgressFill" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div class="booth-toolbar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="boothSearch" class="search-input" placeholder="동아리명, 체험 내용, 교실 검색..." />
+        </div>
+
+        <div class="chip-row" id="boothFilterChips">
+          <button class="chip active" data-filter="all">전체 (23)</button>
+          <button class="chip" data-filter="2">2층 (4)</button>
+          <button class="chip" data-filter="3">3층 (11)</button>
+          <button class="chip" data-filter="4">4층 (7)</button>
+          <button class="chip" data-filter="5">5층 (1)</button>
+          <button class="chip" data-filter="visited">방문 완료</button>
+          <button class="chip" data-filter="unvisited">미방문</button>
+        </div>
+      </div>
+
+      <div class="booth-grid" id="boothGrid"></div>
+
+      <div class="inline-note">
+        ※ 동아리 <strong>'브릿지'(밴드)</strong>는 부스를 운영하지 않고 2부 공연(강당 한울마루)에 참여합니다.
+      </div>
+    </section>
+
+    <!-- TAB 3: 층별 배치도 -->
+    <section class="tab-panel" id="tab-floormap">
+      <div class="card">
+        <div class="map-toolbar">
+          <div class="floor-tabs" id="floorTabs">
+            <button class="floor-tab" data-floor="2">2층</button>
+            <button class="floor-tab active" data-floor="3">3층</button>
+            <button class="floor-tab" data-floor="4">4층</button>
+            <button class="floor-tab" data-floor="5">5층</button>
+          </div>
+          <div class="map-right-tools">
+            <select id="floorBoothQuickSelect" class="quick-select" aria-label="동아리 바로 찾기"></select>
+            <div class="zoom-group" id="mainMapZoom">
+              <button class="zoom-btn active" data-zoom="100">100%</button>
+              <button class="zoom-btn" data-zoom="130">130%</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="svg-viewport" id="mainSvgViewport">
+          <div class="svg-inner" id="mainSvgInner"></div>
+        </div>
+
+        <div class="map-legend">
+          <span class="legend-item"><span class="legend-box" style="background:#eef2ff;border:1.5px solid #4f46e5;"></span>운영 부스 (터치 시 상세)</span>
+          <span class="legend-item"><span class="legend-box" style="background:#fff1f2;border:2px solid #f43f5e;"></span>선택된 위치</span>
+          <span class="legend-item"><span class="legend-box" style="background:#ecfdf5;border:1.5px solid #10b981;"></span>방문 완료</span>
+          <span class="legend-item"><span class="legend-box" style="background:#f1f5f9;border:1px solid #cbd5e1;"></span>화장실·계단·편의시설</span>
+        </div>
+
+        <div id="mapSelectedPanel"></div>
+      </div>
+    </section>
+
+    <!-- TAB: 2부 공연 순서 -->
+    <section class="tab-panel" id="tab-program">
+      <div class="prog-header-bar">
+        <div>
+          <h2 class="prog-header-title">🎤 2부 꿈·끼 공연 한마당 순서표</h2>
+          <p class="prog-header-sub">장소: 강당(한울마루) · 12:00 입장 / 12:25 오프닝 시작</p>
+        </div>
+        <div class="prog-stat-pills">
+          <span class="prog-stat-pill">총 22팀 무대</span>
+          <span class="prog-stat-pill">🎁 행운권 추첨 2회</span>
+          <span class="prog-stat-pill">☕ 13:48 휴식</span>
+        </div>
+      </div>
+
+      <div class="prog-list-card" id="programList"></div>
+
+      <div class="inline-note">
+        ※ 상황에 따라 공연 시간 및 순서가 변경될 수 있습니다.
+      </div>
+    </section>
+
+    <!-- TAB 4: 강당 배치도 -->
+    <section class="tab-panel" id="tab-auditorium">
+      <div class="card">
+        <h2 class="card-title">🎭 2부 공연 강당 배치도 (한울마루)</h2>
+
+        <div class="svg-viewport">
+          <div class="svg-inner" id="auditoriumSvgWrap"></div>
+        </div>
+
+        <div class="map-legend">
+          <span class="legend-item"><span class="legend-box" style="background:#ffedd5;border:1.5px solid #ea580c;"></span>2학년 (174명)</span>
+          <span class="legend-item"><span class="legend-box" style="background:#dbeafe;border:1.5px solid #2563eb;"></span>1학년 (164명)</span>
+          <span class="legend-item"><span class="legend-box" style="background:#dcfce7;border:1.5px solid #16a34a;"></span>교사석</span>
+          <span class="legend-item"><span class="legend-box" style="background:#9333ea;border-radius:50%;"></span>공연 진행 요원</span>
+          <span class="legend-item"><span class="legend-box" style="background:#ea580c;border-radius:50%;"></span>2학년 안전요원</span>
+          <span class="legend-item"><span class="legend-box" style="background:#16a34a;border-radius:50%;"></span>1학년 안전요원</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="footer-brand">
+      <img src="data:image/png;base64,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" alt="안남고등학교 교표" class="footer-emblem" />
+      <span class="footer-school-name">안남고등학교</span>
+    </div>
+  </footer>
+
+  <!-- LOCATION SPOTLIGHT MODAL -->
+  <div class="modal-backdrop" id="locationModal" role="dialog" aria-modal="true" aria-labelledby="modalClubName">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div style="min-width:0;">
+          <div class="modal-sub" id="modalFloorRoom">3층 · 1-2</div>
+          <h3 class="modal-title" id="modalClubName">뷰티풀</h3>
+        </div>
+        <button class="modal-close" id="closeModalBtn" aria-label="닫기">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="map-toolbar">
+          <div style="font-size:13.5px;color:var(--text-sub);font-weight:600;" id="modalTopicText"></div>
+          <div class="zoom-group" id="modalMapZoom">
+            <button class="zoom-btn active" data-zoom="100">100%</button>
+            <button class="zoom-btn" data-zoom="130">130%</button>
+          </div>
+        </div>
+        <div class="svg-viewport" id="modalSvgViewport">
+          <div class="svg-inner" id="modalSvgInner"></div>
+        </div>
+        <div style="display:flex;gap:8px;margin-top:14px;align-items:center;justify-content:flex-end;flex-wrap:wrap;">
+          <button class="btn btn-stamp" id="modalStampBtn" style="flex:0 0 auto;padding:9px 14px;">☆ 방문 체크</button>
+          <button class="btn btn-map" id="modalOpenFullMapBtn" style="flex:0 0 auto;padding:9px 14px;">전체 배치도에서 보기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ===== DATA =====
+    const SCHEDULE_GROUPS = [
+      {
+        badge: '1부 · 오전',
+        badgeClass: 'p1',
+        title: '꿈·끼 동아리 한마당',
+        location: '본관 2~5층',
+        items: [
+          { time: '08:40 ~ 08:50', title: '각 동아리 학생 출결 확인' },
+          { time: '08:50 ~ 09:00', title: '개관식 (본관 1층 현관)' },
+          { time: '08:50 ~ 10:40', title: '동아리 활동 및 관람 (본관 2~5층)', rowClass: 'main-event' },
+          { time: '10:40 ~ 11:00', title: '동아리 활동 마무리 및 부스 정리' }
+        ]
+      },
+      {
+        badge: '점심',
+        badgeClass: 'lunch',
+        title: '점심시간',
+        location: '11:00 ~ 11:50',
+        items: [
+          { time: '11:00 ~ 11:50', title: '점심시간' }
+        ]
+      },
+      {
+        badge: '2부 · 오후',
+        badgeClass: 'p2',
+        title: '꿈·끼 공연 한마당',
+        location: '강당(한울마루)',
+        items: [
+          { time: '12:00 ~ 12:20', title: '강당 입장' },
+          { time: '12:25 ~ 15:20', title: '안남제 공연 (클로징 및 봉사활동, 학급 종례 포함)', rowClass: 'main-event-p2' }
+        ]
+      }
+    ];
+
+    const BOOTHS = [
+      { id: 1, floor: 2, name: '넥서스', topic: '파이썬 미니게임 체험', room: '컴퓨터실' },
+      { id: 2, floor: 2, name: '이에스씨 A, B', topic: '스포츠 한마당', room: '영어교과교실' },
+      { id: 3, floor: 2, name: '수리탐구시그마', topic: '확률의 신 (확률 게임)', room: '수학교과교실' },
+      { id: 4, floor: 2, name: '미디어탐구부', topic: '대중음악을 활용한 자기표현 활동', room: '늘배움터' },
+      { id: 5, floor: 3, name: '스크린셀러', topic: '시네마 카페 (영화 주제 미니 게임)', room: '1-1' },
+      { id: 6, floor: 3, name: '뷰티풀', topic: '향기 맡고, 얼굴 맡겨 (페이스 페인팅·나만의 향수 만들기)', room: '1-2' },
+      { id: 7, floor: 3, name: '파이데이아', topic: '내 마음을 말랑하게 (심리 힐링 카페·말랑이 만들기)', room: '1-3' },
+      { id: 8, floor: 3, name: '스포티브', topic: '턱걸이 노래방', room: '1-4' },
+      { id: 9, floor: 3, name: '4자성어', topic: '4자성어의 지혜를 배우다!', room: '1-5' },
+      { id: 10, floor: 3, name: '미래사회탐구', topic: '미래 사회에는 어떤 일이?', room: '1-6' },
+      { id: 11, floor: 3, name: '메디컬케어', topic: '찐친 탐구영역 (문답을 통해 마음 맞는 친구 찾기)', room: '1-7' },
+      { id: 12, floor: 3, name: '시냅스', topic: '생명과학 실험 활동', room: '과학교과교실' },
+      { id: 13, floor: 3, name: '라온제나 A, B', topic: '방탈출: 두뇌 풀가동! 과학적으로 탈출하라!', room: '과학실1, 2' },
+      { id: 14, floor: 3, name: '아르케미아', topic: '점탄성 실험실: 나만의 슬라임 공방', room: '과학실3' },
+      { id: 15, floor: 3, name: '학생회', topic: '마음 우체국 & 인생네컷', room: '꿈틀카페' },
+      { id: 16, floor: 4, name: '스포츠인문사회독서토론 & 사격부A', topic: '북북 룰루랄라 (책과 함께하는 사격체험 등 스포츠·인문·사회 활동)', room: '2-1' },
+      { id: 17, floor: 4, name: '엔지', topic: '영어 퀴즈 카페', room: '2-3' },
+      { id: 18, floor: 4, name: '세레니타스', topic: '세레니타스 이모저모', room: '2-4' },
+      { id: 19, floor: 4, name: '코스모스', topic: 'UV팔찌 만들기', room: '2-5' },
+      { id: 20, floor: 4, name: '캔버스', topic: '놀고 그린 하루 (보드게임·그림&글 후기)', room: '2-6' },
+      { id: 21, floor: 4, name: '세계시민발전소', topic: '세계시민의식 함양을 위한 다양한 이슈 소개', room: '2-7' },
+      { id: 22, floor: 4, name: '요리조리A', topic: '요리 지식 퀴즈 및 음식 제공', room: '가사실' },
+      { id: 23, floor: 5, name: '카르페디엠 A, B', topic: '북개팅', room: '도서관' }
+    ];
+
+    const PROGRAM_ITEMS = [
+      { kind: 'stage', cat: 'band', catLabel: '밴드', order: '1', time: '12:30', team: '밴드 (자율 밴드부)', songs: 'Antifreeze, 등대, 이 밤이 지나면', duration: '8분', people: '11명' },
+      { kind: 'event', subkind: 'lucky', order: '진행', time: '12:38', title: '창체 밴드 악기 세팅·튜닝, 행운권 추첨① (5명)', duration: '6분', people: '' },
+      { kind: 'stage', cat: 'band', catLabel: '밴드', order: '2', time: '12:44', team: '밴드 (창체 밴드부)', songs: '금붕어, 롤링인더딥, 프리텐더', duration: '8분', people: '8명' },
+      { kind: 'event', subkind: 'lucky', order: '진행', time: '12:52', title: '밴드 악기 철수, 행운권 추첨② (5명)', duration: '6분', people: '' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '3', time: '12:58', team: '춤 (혼합)', songs: '소원을 말해봐, 슈퍼소닉, must have love', duration: '5분', people: '4명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '4', time: '13:04', team: '춤 (혼합)', songs: 'new face, champion', duration: '4분', people: '3명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '5', time: '13:09', team: '춤 (혼합)', songs: 'candy, 아브라카다브라', duration: '4분', people: '6명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '6', time: '13:14', team: '춤 (1-4)', songs: 'kissing you, 이뻐이뻐', duration: '5분', people: '9명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '7', time: '13:20', team: '춤 (2-7)', songs: '젠틀맨, 짧은 치마', duration: '3분', people: '6명' },
+      { kind: 'stage', cat: 'vocal', catLabel: '노래', order: '8', time: '13:24', team: '노래 (2-7)', songs: '모래성', duration: '3분 51초', people: '1명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '9', time: '13:29', team: '춤 (혼합)', songs: '테크닉과 코레오 댄스', duration: '4분', people: '2명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '10', time: '13:34', team: '춤 (1-5)', songs: 'Heart Shaker, 내 얘길 들어봐, 풍선', duration: '5분', people: '12명' },
+      { kind: 'stage', cat: 'special', catLabel: '치어리딩', order: '11', time: '13:40', team: '치어리딩 (치어리딩부)', songs: '투혼가, fadeaway, 버터플라이, 지금부터', duration: '8분', people: '13명' },
+      { kind: 'event', subkind: 'breaktime', order: '휴식', time: '13:48', title: 'BREAK TIME (휴식, 착석 안내)', duration: '5분', people: '' },
+      { kind: 'stage', cat: 'dance', catLabel: '댄스', order: '12', time: '13:53', team: '댄스 (댄스부)', songs: '아나콘다, 하얀그리움, 아브라카다브라 등', duration: '8분', people: '8명' },
+      { kind: 'stage', cat: 'vocal', catLabel: '노래·힙합', order: '13', time: '14:02', team: '노래·힙합 (2-4)', songs: 'on to the next', duration: '4분 34초', people: '1명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '14', time: '14:08', team: '춤 (2-4)', songs: 'U you, 커플', duration: '4분', people: '7명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '15', time: '14:13', team: '춤 (1-6)', songs: '상남자, knock knock, honey', duration: '7분', people: '9명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '16', time: '14:21', team: '춤 (혼합)', songs: '아이코닉 하트, 달리, 어머님이 누구니', duration: '3분 30초', people: '5명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '17', time: '14:26', team: '춤 (1-7)', songs: '소원을 말해봐, what is love, Gee', duration: '5분 14초', people: '6명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '18', time: '14:33', team: '춤 (혼합)', songs: 'NoNoNo, Likey', duration: '5분', people: '9명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '19', time: '14:39', team: '춤 (혼합)', songs: 'candy, signal', duration: '3분', people: '7명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '20', time: '14:43', team: '춤 (혼합)', songs: '미스터 츄, All I want for christmas is you', duration: '5분', people: '6명' },
+      { kind: 'stage', cat: 'special', catLabel: '연극·춤', order: '21', time: '14:49', team: '연극, 춤 (혼합)', songs: '수중발레, what is love', duration: '6분 30초', people: '10명' },
+      { kind: 'stage', cat: 'dance', catLabel: '춤', order: '22', time: '14:57', team: '춤 (학생회)', songs: 'pick me', duration: '3분', people: '10명' },
+      { kind: 'event', subkind: 'ceremony', order: '클로징', time: '15:03', title: '클로징, 학급 종례 (~15:20)', duration: '', people: '' }
+    ];
+
+    // Validated zero-overlap architectural SVG floor plans (viewBox width 960)
+    const FLOOR_PLANS = {
+      2: {
+        subtitle: '본관 2층 · 동아리 부스 4개',
+        viewBox: '0 -34 960 356',
+        corridors: [
+          { x: 16, y: 46, w: 830, h: 120 },
+          { x: 634, y: 150, w: 44, h: 158 },
+          { x: 634, y: 224, w: 310, h: 84 }
+        ],
+        stairs: [
+          { x: 16, y: 58, w: 24, h: 48 },
+          { x: 274, y: 46, w: 26, h: 44 },
+          { x: 820, y: 46, w: 26, h: 44 },
+          { x: 678, y: 174, w: 26, h: 44 }
+        ],
+        rooms: [
+          { x: 300, y: 46, w: 64, h: 44, label: '화장실(여)', type: 'facility' },
+          { x: 364, y: 46, w: 64, h: 44, label: '화장실(남)', type: 'facility' },
+          { x: 428, y: 46, w: 112, h: 44, label: '교직원 휴게실(여)', type: 'facility' },
+          { x: 40, y: 58, w: 86, h: 48, label: '생활안전부', type: 'normal' },
+          { x: 126, y: 58, w: 92, h: 48, room: '늘배움터', club: '미디어탐구부', boothId: 4, type: 'booth' },
+          { x: 204, y: 114, w: 94, h: 54, room: '수학교과교실', club: '수리탐구시그마', boothId: 3, type: 'booth' },
+          { x: 298, y: 114, w: 68, h: 54, label: '본교무실', type: 'normal' },
+          { x: 366, y: 114, w: 52, h: 54, label: '교감실', type: 'normal' },
+          { x: 418, y: 114, w: 92, h: 54, room: '영어교과교실', club: '이에스씨 A, B', boothId: 2, type: 'booth' },
+          { x: 510, y: 114, w: 56, h: 54, label: '배움터1', type: 'normal' },
+          { x: 566, y: 114, w: 68, h: 54, label: '융합정보부', type: 'normal' },
+          { x: 678, y: 114, w: 84, h: 54, label: '교육과정부\n인문자치부', type: 'normal' },
+          { x: 762, y: 114, w: 84, h: 54, label: '학교운영\n위원회실', type: 'normal' },
+          { x: 846, y: 46, w: 98, h: 122, label: '학생식당', type: 'facility' },
+          { x: 704, y: 174, w: 82, h: 44, label: '화장실', type: 'facility' },
+          { x: 634, y: 244, w: 70, h: 64, room: '컴퓨터실', club: '넥서스', boothId: 1, type: 'booth' },
+          { x: 704, y: 244, w: 64, h: 64, label: '늘배움\n제작소', type: 'normal' },
+          { x: 768, y: 244, w: 52, h: 64, label: '동아리\n실1', type: 'normal' },
+          { x: 820, y: 244, w: 72, h: 64, label: '학생회실\n학부모회실', type: 'normal' },
+          { x: 892, y: 244, w: 52, h: 64, label: '동아리\n실2', type: 'normal' }
+        ],
+        labels: [
+          { x: 52, y: -12, text: '2층', isFloor: true },
+          { x: 246, y: 76, text: '휴게공간' },
+          { x: 656, y: 197, text: '전시공간', rotate: true }
+        ]
+      },
+      3: {
+        subtitle: '본관 3층 · 동아리 부스 11개',
+        viewBox: '0 -34 960 356',
+        corridors: [
+          { x: 16, y: 46, w: 822, h: 120 },
+          { x: 648, y: 150, w: 40, h: 158 },
+          { x: 648, y: 224, w: 296, h: 84 }
+        ],
+        stairs: [
+          { x: 16, y: 58, w: 24, h: 48 },
+          { x: 286, y: 46, w: 26, h: 44 },
+          { x: 812, y: 46, w: 26, h: 44 },
+          { x: 688, y: 174, w: 26, h: 44 }
+        ],
+        rooms: [
+          { x: 312, y: 46, w: 64, h: 44, label: '화장실(여)', type: 'facility' },
+          { x: 376, y: 46, w: 64, h: 44, label: '화장실(남)', type: 'facility' },
+          { x: 440, y: 46, w: 112, h: 44, label: '교직원 휴게실(남)', type: 'facility' },
+          { x: 40, y: 58, w: 68, h: 48, room: '1-7', club: '메디컬케어', boothId: 11, type: 'booth' },
+          { x: 108, y: 58, w: 76, h: 48, room: '1-6', club: '미래사회탐구', boothId: 10, type: 'booth' },
+          { x: 184, y: 58, w: 60, h: 48, room: '1-5', club: '4자성어', boothId: 9, type: 'booth' },
+          { x: 244, y: 114, w: 70, h: 54, room: '꿈틀카페', club: '학생회', boothId: 15, type: 'booth' },
+          { x: 314, y: 114, w: 66, h: 54, room: '1-4', club: '스포티브', boothId: 8, type: 'booth' },
+          { x: 380, y: 114, w: 68, h: 54, room: '1-3', club: '파이데이아', boothId: 7, type: 'booth' },
+          { x: 448, y: 114, w: 66, h: 54, room: '1-2', club: '뷰티풀', boothId: 6, type: 'booth' },
+          { x: 514, y: 114, w: 70, h: 54, room: '1-1', club: '스크린셀러', boothId: 5, type: 'booth' },
+          { x: 584, y: 114, w: 64, h: 54, label: '1학년\n교무실', type: 'normal' },
+          { x: 688, y: 114, w: 60, h: 54, label: '배움터2', type: 'normal' },
+          { x: 748, y: 114, w: 90, h: 54, room: '과학교과교실', club: '시냅스', boothId: 12, type: 'booth' },
+          { x: 838, y: 46, w: 106, h: 122, label: '강당\n(한울마루)', type: 'facility' },
+          { x: 714, y: 174, w: 84, h: 44, label: '화장실', type: 'facility' },
+          { x: 648, y: 244, w: 78, h: 64, room: '과학실1', club: '라온제나A', boothId: 13, type: 'booth' },
+          { x: 726, y: 244, w: 60, h: 64, label: '창의\n과학부', type: 'normal' },
+          { x: 786, y: 244, w: 78, h: 64, room: '과학실2', club: '라온제나B', boothId: 13, type: 'booth' },
+          { x: 864, y: 244, w: 80, h: 64, room: '과학실3', club: '아르케미아', boothId: 14, type: 'booth' }
+        ],
+        labels: [
+          { x: 52, y: -12, text: '3층', isFloor: true },
+          { x: 265, y: 76, text: '휴게공간' },
+          { x: 668, y: 197, text: '홈베이스1', rotate: true }
+        ]
+      },
+      4: {
+        subtitle: '본관 4층 · 동아리 부스 7개',
+        viewBox: '0 -34 960 356',
+        corridors: [
+          { x: 16, y: 46, w: 880, h: 120 },
+          { x: 648, y: 150, w: 40, h: 158 },
+          { x: 648, y: 224, w: 296, h: 84 }
+        ],
+        stairs: [
+          { x: 16, y: 58, w: 24, h: 48 },
+          { x: 286, y: 46, w: 26, h: 44 },
+          { x: 870, y: 46, w: 26, h: 44 },
+          { x: 688, y: 174, w: 26, h: 44 }
+        ],
+        rooms: [
+          { x: 312, y: 46, w: 64, h: 44, label: '화장실(여)', type: 'facility' },
+          { x: 376, y: 46, w: 64, h: 44, label: '화장실(남)', type: 'facility' },
+          { x: 440, y: 46, w: 112, h: 44, label: '교직원 화장실', type: 'facility' },
+          { x: 40, y: 58, w: 62, h: 48, label: '배움터4', type: 'normal' },
+          { x: 102, y: 58, w: 62, h: 48, label: '배움터3', type: 'normal' },
+          { x: 164, y: 58, w: 76, h: 48, label: '사회교과\n교실', type: 'normal' },
+          { x: 236, y: 114, w: 92, h: 54, room: '2-7', club: '세계시민발전소', boothId: 21, type: 'booth' },
+          { x: 328, y: 114, w: 64, h: 54, room: '2-6', club: '캔버스', boothId: 20, type: 'booth' },
+          { x: 392, y: 114, w: 66, h: 54, room: '2-5', club: '코스모스', boothId: 19, type: 'booth' },
+          { x: 458, y: 114, w: 72, h: 54, room: '2-4', club: '세레니타스', boothId: 18, type: 'booth' },
+          { x: 530, y: 114, w: 56, h: 54, room: '2-3', club: '엔지', boothId: 17, type: 'booth' },
+          { x: 586, y: 114, w: 62, h: 54, label: '2학년\n교무실', type: 'normal' },
+          { x: 688, y: 114, w: 64, h: 54, label: '2-2', type: 'normal' },
+          { x: 752, y: 114, w: 144, h: 54, room: '2-1', club: '독서토론·사격부A', boothId: 16, type: 'booth' },
+          { x: 714, y: 174, w: 84, h: 44, label: '화장실', type: 'facility' },
+          { x: 648, y: 244, w: 68, h: 64, label: '면학실1', type: 'normal' },
+          { x: 716, y: 244, w: 68, h: 64, label: '면학실2', type: 'normal' },
+          { x: 784, y: 244, w: 92, h: 64, room: '가사실', club: '요리조리A', boothId: 22, type: 'booth' },
+          { x: 876, y: 244, w: 68, h: 64, label: '음악실', type: 'normal' }
+        ],
+        labels: [
+          { x: 52, y: -12, text: '4층', isFloor: true },
+          { x: 263, y: 76, text: '휴게공간' },
+          { x: 668, y: 197, text: '홈베이스2', rotate: true }
+        ]
+      },
+      5: {
+        subtitle: '본관 5층 · 동아리 부스 1개',
+        viewBox: '0 -34 960 356',
+        corridors: [
+          { x: 16, y: 46, w: 846, h: 120 },
+          { x: 648, y: 150, w: 40, h: 158 },
+          { x: 648, y: 224, w: 296, h: 84 }
+        ],
+        stairs: [
+          { x: 16, y: 58, w: 24, h: 48 },
+          { x: 286, y: 46, w: 26, h: 44 },
+          { x: 836, y: 46, w: 26, h: 44 },
+          { x: 688, y: 174, w: 26, h: 44 }
+        ],
+        rooms: [
+          { x: 312, y: 46, w: 64, h: 44, label: '화장실(여)', type: 'facility' },
+          { x: 376, y: 46, w: 64, h: 44, label: '화장실(남)', type: 'facility' },
+          { x: 440, y: 46, w: 112, h: 44, label: '교직원 휴게실(여)', type: 'facility' },
+          { x: 40, y: 58, w: 60, h: 48, label: '3-7', type: 'normal' },
+          { x: 100, y: 58, w: 60, h: 48, label: '3-6', type: 'normal' },
+          { x: 160, y: 58, w: 60, h: 48, label: '3-5', type: 'normal' },
+          { x: 236, y: 114, w: 62, h: 54, label: '3-4', type: 'normal' },
+          { x: 298, y: 114, w: 62, h: 54, label: '3-3', type: 'normal' },
+          { x: 360, y: 114, w: 62, h: 54, label: '3-2', type: 'normal' },
+          { x: 422, y: 114, w: 62, h: 54, label: '3-1', type: 'normal' },
+          { x: 484, y: 114, w: 92, h: 54, label: '3학년 교무실', type: 'normal' },
+          { x: 576, y: 114, w: 72, h: 54, label: '진로\n진학부', type: 'normal' },
+          { x: 688, y: 114, w: 86, h: 54, label: '진로\n활동실', type: 'normal' },
+          { x: 774, y: 114, w: 88, h: 54, label: '면학실3', type: 'normal' },
+          { x: 714, y: 174, w: 84, h: 44, label: '화장실', type: 'facility' },
+          { x: 648, y: 244, w: 86, h: 64, label: '국어교과\n교실', type: 'normal' },
+          { x: 734, y: 244, w: 124, h: 64, room: '도서실(도서관)', club: '카르페디엠 A, B', boothId: 23, type: 'booth' },
+          { x: 858, y: 244, w: 86, h: 64, label: '도서\n정보실', type: 'normal' }
+        ],
+        labels: [
+          { x: 52, y: -12, text: '5층', isFloor: true },
+          { x: 254, y: 76, text: '휴게공간' },
+          { x: 668, y: 197, text: '홈베이스3', rotate: true }
+        ]
+      }
+    };
+
+    // ===== SAFE STORAGE (handles content:// or private modes gracefully) =====
+    const STORAGE_KEY = 'annam_festival_2026_stamps_v2';
+    let visitedIds = new Set();
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('annam_festival_2026_stamps_v1');
+      if (raw) visitedIds = new Set(JSON.parse(raw));
+    } catch (e) {
+      visitedIds = new Set();
+    }
+
+    function saveStamps() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify([...visitedIds]));
+      } catch (e) {
+        // Ignore storage errors in restricted webviews
+      }
+    }
+
+    // ===== STATE =====
+    let currentTab = 'schedule';
+    let currentBoothFilter = 'all';
+    let currentSearch = '';
+    let currentMapFloor = 3;
+    let selectedMapBoothId = 6; // 기본 선택: 뷰티풀 (3층 1-2)
+    let mainMapZoom = 100;
+    let modalMapZoom = 100;
+    let modalBoothId = null;
+    let resetConfirmTimer = null;
+
+    function toggleStamp(id) {
+      if (visitedIds.has(id)) visitedIds.delete(id);
+      else visitedIds.add(id);
+      saveStamps();
+      renderBooths();
+      renderMainFloorMap();
+      if (modalBoothId !== null) updateModalStampBtn();
+    }
+
+    // ===== SCHEDULE =====
+    function renderSchedule() {
+      document.getElementById('scheduleGroups').innerHTML = SCHEDULE_GROUPS.map(group => `
+        <div class="schedule-card">
+          <div class="schedule-card-head">
+            <div class="sc-head-left">
+              <span class="part-badge ${group.badgeClass}">${group.badge}</span>
+              <span class="sc-head-title">${group.title}</span>
+            </div>
+            <span class="sc-head-loc">${group.location}</span>
+          </div>
+          ${group.items.map(item => `
+            <div class="schedule-row ${item.rowClass || ''}">
+              <div class="time-pill">${item.time}</div>
+              <div class="row-body">
+                <div class="row-title">${item.title}</div>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `).join('');
+    }
+
+    // ===== BOOTHS =====
+    function renderBooths() {
+      const total = BOOTHS.length;
+      const done = visitedIds.size;
+      document.getElementById('stampCountText').textContent = `${done} / ${total} 방문`;
+      document.getElementById('stampProgressFill').style.width = `${Math.round((done / total) * 100)}%`;
+
+      const q = currentSearch.trim().toLowerCase();
+      const filtered = BOOTHS.filter(b => {
+        if (currentBoothFilter === 'visited' && !visitedIds.has(b.id)) return false;
+        if (currentBoothFilter === 'unvisited' && visitedIds.has(b.id)) return false;
+        if (['2', '3', '4', '5'].includes(currentBoothFilter) && String(b.floor) !== currentBoothFilter) return false;
+        if (q) {
+          const hay = `${b.name} ${b.topic} ${b.room} ${b.floor}층`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const grid = document.getElementById('boothGrid');
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="card" style="grid-column:1/-1;text-align:center;color:var(--text-muted);padding:34px;">조건에 맞는 동아리 부스가 없습니다.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(b => {
+        const isDone = visitedIds.has(b.id);
+        return `
+          <article class="booth-card ${isDone ? 'visited' : ''}">
+            <div>
+              <div class="booth-head">
+                <div class="booth-badges">
+                  <span class="floor-tag">${b.floor}층</span>
+                  <span class="room-tag">${b.room}</span>
+                </div>
+                <span class="booth-num">#${String(b.id).padStart(2, '0')}</span>
+              </div>
+              <h3 class="booth-name">${b.name}</h3>
+              <div class="booth-topic">${b.topic}</div>
+            </div>
+            <div class="booth-actions">
+              <button class="btn btn-map" type="button" onclick="openLocationModal(${b.id})">📍 위치 보기</button>
+              <button class="btn btn-stamp ${isDone ? 'done' : ''}" type="button" onclick="toggleStamp(${b.id})">
+                ${isDone ? '✓ 방문 완료' : '☆ 방문 체크'}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // ===== ARCHITECTURAL SVG FLOOR PLAN =====
+    function estimateTextWidth(str, fontSize) {
+      let w = 0;
+      for (const ch of str) {
+        w += fontSize * (ch.charCodeAt(0) > 127 ? 0.96 : 0.58);
+      }
+      return w;
+    }
+
+    function buildFloorSVG(floor, highlightBoothId, onRoomClickName, svgIdPrefix) {
+      const plan = FLOOR_PLANS[floor];
+      if (!plan) return '';
+      const filterId = `coralGlow_${svgIdPrefix}`;
+
+      const highlightedRooms = [];
+      let roomsSvg = '';
+
+      plan.rooms.forEach(r => {
+        const isBooth = r.type === 'booth';
+        const isHighlighted = isBooth && r.boothId === highlightBoothId;
+        const isVisited = isBooth && visitedIds.has(r.boothId);
+        if (isHighlighted) highlightedRooms.push(r);
+
+        let cls = 'fp-room-normal';
+        if (r.type === 'facility') cls = 'fp-room-facility';
+        if (isBooth) {
+          cls = 'fp-room-booth' + (isVisited ? ' visited' : '') + (isHighlighted ? ' highlighted' : '');
+        }
+
+        const styleAttr = isHighlighted ? `style="filter:url(#${filterId});"` : '';
+        const clickAttr = isBooth ? `onclick="${onRoomClickName}(${r.boothId})"` : '';
+        roomsSvg += `<rect x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" rx="6" class="${cls}" ${styleAttr} ${clickAttr} />`;
+
+        const cx = r.x + r.w / 2;
+        const cy = r.y + r.h / 2;
+
+        if (isBooth) {
+          const clubCls = 'fp-text-club' + (isVisited ? ' visited' : '') + (isHighlighted ? ' highlighted' : '');
+          roomsSvg += `<text x="${cx}" y="${cy - 5}" class="fp-text-room">${r.room}</text>`;
+          roomsSvg += `<text x="${cx}" y="${cy + 12}" class="${clubCls}">${r.club}</text>`;
+          if (isVisited && !isHighlighted) {
+            roomsSvg += `<circle cx="${r.x + r.w - 9}" cy="${r.y + 9}" r="6" fill="#10b981" />`;
+            roomsSvg += `<text x="${r.x + r.w - 9}" y="${r.y + 12.5}" font-size="8.5" font-weight="800" fill="#fff" text-anchor="middle">✓</text>`;
+          }
+        } else {
+          const lines = (r.label || '').split('\n');
+          const txtCls = r.type === 'facility' ? 'fp-text-facility' : 'fp-text-room';
+          if (lines.length === 1) {
+            roomsSvg += `<text x="${cx}" y="${cy + 4}" class="${txtCls}">${lines[0]}</text>`;
+          } else {
+            roomsSvg += `<text x="${cx}" y="${cy - 2}" class="${txtCls}">${lines[0]}</text>`;
+            roomsSvg += `<text x="${cx}" y="${cy + 12}" class="${txtCls}">${lines[1]}</text>`;
+          }
+        }
+      });
+
+      let stairsSvg = '';
+      plan.stairs.forEach(s => {
+        stairsSvg += `<rect x="${s.x}" y="${s.y}" width="${s.w}" height="${s.h}" rx="3" class="fp-stairs" />`;
+        for (let i = 1; i < 5; i++) {
+          const ly = s.y + (s.h / 5) * i;
+          stairsSvg += `<line x1="${s.x + 2}" y1="${ly}" x2="${s.x + s.w - 2}" y2="${ly}" stroke="#94a3b8" stroke-width="1" />`;
+        }
+      });
+
+      const corrSvg = plan.corridors
+        .map(c => `<rect x="${c.x}" y="${c.y}" width="${c.w}" height="${c.h}" rx="10" class="fp-corridor" />`)
+        .join('');
+
+      const labelsSvg = plan.labels.map(l => {
+        if (l.isFloor) {
+          return `
+            <rect x="${l.x - 36}" y="${l.y - 16}" width="72" height="27" rx="13.5" fill="#1e1b4b" />
+            <text x="${l.x}" y="${l.y + 2}" font-size="13.5" font-weight="800" fill="#fde68a" text-anchor="middle">${l.text}</text>
+            ${plan.subtitle ? `<text x="${l.x + 48}" y="${l.y + 2}" font-size="12" font-weight="700" fill="#475569">${plan.subtitle}</text>` : ''}
+          `;
+        }
+        if (l.rotate) {
+          return `<text x="${l.x}" y="${l.y}" class="fp-text-facility" transform="rotate(-90 ${l.x} ${l.y})">${l.text}</text>`;
+        }
+        return `<text x="${l.x}" y="${l.y}" class="fp-text-facility">${l.text}</text>`;
+      }).join('');
+
+      // Collision-avoidant Wayfinding Spotlight Overlay
+      let spotlightSvg = '';
+      const tipPositions = highlightedRooms.map(r => {
+        const cx = r.x + r.w / 2;
+        const tipText = `[${r.room}] ${r.club}`;
+        const tipW = Math.max(114, estimateTextWidth(tipText, 11) + 22);
+        let tipX = Math.max(10, Math.min(950 - tipW, cx - tipW / 2));
+        let tipY = Math.max(4, r.y - 54);
+        return { r, cx, cy: r.y + r.h / 2, tipText, tipW, tipX, tipY };
+      });
+
+      // Prevent tooltip horizontal overlap when two rooms (과학실1 & 과학실2) are highlighted together
+      if (tipPositions.length >= 2) {
+        tipPositions.sort((a, b) => a.tipX - b.tipX);
+        for (let i = 1; i < tipPositions.length; i++) {
+          const prev = tipPositions[i - 1];
+          const curr = tipPositions[i];
+          if (curr.tipX < prev.tipX + prev.tipW + 8) {
+            const shift = (prev.tipX + prev.tipW + 8 - curr.tipX) / 2;
+            prev.tipX = Math.max(10, prev.tipX - shift);
+            curr.tipX = Math.min(950 - curr.tipW, curr.tipX + shift);
+          }
+        }
+      }
+
+      tipPositions.forEach(p => {
+        const { r, cx, cy, tipText, tipW, tipX, tipY } = p;
+        spotlightSvg += `
+          <circle cx="${cx}" cy="${cy}" r="10" class="spotlight-radar" />
+          <g class="spotlight-pin-group">
+            <path d="M ${cx} ${r.y + 4} C ${cx - 10} ${r.y - 10}, ${cx - 10} ${r.y - 22}, ${cx} ${r.y - 22} C ${cx + 10} ${r.y - 22}, ${cx + 10} ${r.y - 10}, ${cx} ${r.y + 4} Z" fill="#f43f5e" stroke="#ffffff" stroke-width="2" />
+            <circle cx="${cx}" cy="${r.y - 12}" r="3.5" fill="#ffffff" />
+          </g>
+          <g style="pointer-events:none;">
+            <rect x="${tipX}" y="${tipY}" width="${tipW}" height="24" rx="12" fill="#1e1b4b" opacity="0.95" />
+            <text x="${tipX + tipW / 2}" y="${tipY + 15.5}" font-size="11" font-weight="800" fill="#fde68a" text-anchor="middle">${tipText}</text>
+          </g>
+        `;
+      });
+
+      return `
+        <svg class="fp-svg" viewBox="${plan.viewBox}" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="${filterId}" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#f43f5e" flood-opacity="0.55" />
+            </filter>
+          </defs>
+          ${corrSvg}
+          ${stairsSvg}
+          ${roomsSvg}
+          ${labelsSvg}
+          ${spotlightSvg}
+        </svg>
+      `;
+    }
+
+    function scrollViewportToBooth(viewportEl, innerEl, floor, boothId) {
+      const plan = FLOOR_PLANS[floor];
+      if (!plan) return;
+      const target = plan.rooms.find(r => r.boothId === boothId);
+      if (!target) return;
+      const ratio = (target.x + target.w / 2) / 960;
+      const scrollTarget = Math.max(0, innerEl.scrollWidth * ratio - viewportEl.clientWidth / 2);
+      viewportEl.scrollTo({ left: scrollTarget, behavior: 'smooth' });
+    }
+
+    function renderMainFloorMap() {
+      document.querySelectorAll('#floorTabs .floor-tab').forEach(btn => {
+        btn.classList.toggle('active', Number(btn.dataset.floor) === currentMapFloor);
+      });
+
+      // Populate quick select for current floor
+      const quickSel = document.getElementById('floorBoothQuickSelect');
+      const floorBooths = BOOTHS.filter(b => b.floor === currentMapFloor);
+      quickSel.innerHTML = floorBooths
+        .map(b => `<option value="${b.id}" ${b.id === selectedMapBoothId ? 'selected' : ''}>[${b.room}] ${b.name}</option>`)
+        .join('');
+
+      const inner = document.getElementById('mainSvgInner');
+      inner.classList.toggle('zoomed', mainMapZoom === 130);
+      inner.innerHTML = buildFloorSVG(currentMapFloor, selectedMapBoothId, 'selectMainMapBooth', 'main');
+
+      const booth = BOOTHS.find(b => b.id === selectedMapBoothId && b.floor === currentMapFloor);
+      const panel = document.getElementById('mapSelectedPanel');
+      if (booth) {
+        const isDone = visitedIds.has(booth.id);
+        panel.innerHTML = `
+          <div class="selected-booth-panel">
+            <div class="sbp-main">
+              <div>
+                <span class="floor-tag">${booth.floor}층</span>
+                <span class="room-tag">${booth.room}</span>
+              </div>
+              <div class="sbp-name">${booth.name}</div>
+              <div class="sbp-topic">${booth.topic}</div>
+            </div>
+            <button class="btn btn-stamp ${isDone ? 'done' : ''}" type="button" style="flex:0 0 auto;padding:10px 16px;" onclick="toggleStamp(${booth.id})">
+              ${isDone ? '✓ 방문 완료' : '☆ 방문 체크'}
+            </button>
+          </div>
+        `;
+      } else {
+        panel.innerHTML = `<div style="margin-top:12px;font-size:13px;color:var(--text-muted);text-align:center;">파란색 부스 교실을 터치하면 상세 정보와 위치 스포트라이트가 표시됩니다.</div>`;
+      }
+    }
+
+    function selectMainMapBooth(boothId) {
+      selectedMapBoothId = boothId;
+      renderMainFloorMap();
+    }
+
+    // ===== LOCATION MODAL =====
+    function openLocationModal(boothId) {
+      const booth = BOOTHS.find(b => b.id === boothId);
+      if (!booth) return;
+      modalBoothId = boothId;
+      document.getElementById('modalFloorRoom').textContent = `${booth.floor}층 · ${booth.room}`;
+      document.getElementById('modalClubName').textContent = booth.name;
+      document.getElementById('modalTopicText').textContent = booth.topic;
+
+      const inner = document.getElementById('modalSvgInner');
+      inner.classList.toggle('zoomed', modalMapZoom === 130);
+      inner.innerHTML = buildFloorSVG(booth.floor, booth.id, 'switchModalBooth', 'modal');
+      updateModalStampBtn();
+
+      document.getElementById('locationModal').classList.add('open');
+      setTimeout(() => {
+        scrollViewportToBooth(document.getElementById('modalSvgViewport'), inner, booth.floor, booth.id);
+      }, 60);
+    }
+
+    function switchModalBooth(boothId) {
+      openLocationModal(boothId);
+    }
+
+    function updateModalStampBtn() {
+      const btn = document.getElementById('modalStampBtn');
+      const isDone = visitedIds.has(modalBoothId);
+      btn.className = `btn btn-stamp ${isDone ? 'done' : ''}`;
+      btn.textContent = isDone ? '✓ 방문 완료' : '☆ 방문 체크';
+    }
+
+    function closeLocationModal() {
+      document.getElementById('locationModal').classList.remove('open');
+      modalBoothId = null;
+    }
+
+    // ===== 2부 공연 순서 =====
+    function renderProgram() {
+      const listEl = document.getElementById('programList');
+      listEl.innerHTML = PROGRAM_ITEMS.map(item => {
+        if (item.kind === 'event') {
+          return `
+            <div class="prog-special-row ${item.subkind}">
+              <div class="prog-order-col">
+                <span class="prog-special-badge">${item.order}</span>
+                <span class="prog-time">${item.time}</span>
+              </div>
+              <div class="prog-main-col">
+                <div class="prog-special-title">${item.title}</div>
+              </div>
+              <div class="prog-meta-col">
+                ${item.duration ? `<span class="prog-meta-chip">⏱ ${item.duration}</span>` : ''}
+              </div>
+            </div>
+          `;
+        }
+        const catCls = `prog-cat-${item.cat}`;
+        return `
+          <div class="prog-row">
+            <div class="prog-order-col">
+              <span class="prog-num-badge">${String(item.order).padStart(2, '0')}</span>
+              <span class="prog-time">${item.time}</span>
+            </div>
+            <div class="prog-main-col">
+              <div class="prog-top-line">
+                <span class="prog-cat-tag ${catCls}">${item.catLabel}</span>
+                <span class="prog-team-name">${item.team}</span>
+              </div>
+              <div class="prog-songs">🎵 ${item.songs}</div>
+            </div>
+            <div class="prog-meta-col">
+              ${item.duration ? `<span class="prog-meta-chip">⏱ ${item.duration}</span>` : ''}
+              ${item.people ? `<span class="prog-meta-chip">👥 ${item.people}</span>` : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ===== AUDITORIUM (with realistic mini-desk blocks) =====
+    function buildDeskGrid(x, y, fill, stroke) {
+      let s = '';
+      for (let row = 0; row < 9; row++) {
+        for (let col = 0; col < 3; col++) {
+          s += `<rect x="${x + 4 + col * 11}" y="${y + 7 + row * 22}" width="8" height="14" rx="1.5" fill="${fill}" stroke="${stroke}" stroke-width="0.7" opacity="0.65" />`;
+        }
+      }
+      return s;
+    }
+
+    function renderAuditorium() {
+      const wrap = document.getElementById('auditoriumSvgWrap');
+      const g2 = ['2-1', '2-2', '2-3', '2-4', '2-5', '2-6', '2-7'];
+      const g1 = ['1-1', '1-2', '1-3', '1-4', '1-5', '1-6', '1-7'];
+
+      const g2Svg = g2.map((cls, i) => {
+        const x = 152 + i * 44;
+        return `
+          <g>
+            <rect x="${x}" y="138" width="38" height="22" rx="4" fill="#c2410c" />
+            <text x="${x + 19}" y="153" font-size="11" font-weight="800" fill="#fff" text-anchor="middle">${cls}</text>
+            <rect x="${x}" y="164" width="38" height="210" rx="6" class="aud-block-2" />
+            <g>${buildDeskGrid(x, 164, '#ffffff', '#fdba74')}</g>
+          </g>
+        `;
+      }).join('');
+
+      const g1Svg = g1.map((cls, i) => {
+        const x = 516 + i * 44;
+        return `
+          <g>
+            <rect x="${x}" y="138" width="38" height="22" rx="4" fill="#1d4ed8" />
+            <text x="${x + 19}" y="153" font-size="11" font-weight="800" fill="#fff" text-anchor="middle">${cls}</text>
+            <rect x="${x}" y="164" width="38" height="210" rx="6" class="aud-block-1" />
+            <g>${buildDeskGrid(x, 164, '#ffffff', '#93c5fd')}</g>
+          </g>
+        `;
+      }).join('');
+
+      const buildTeacherDesks = (x) => {
+        let s = '';
+        for (let r = 0; r < 9; r++) {
+          s += `<rect x="${x + 6}" y="${152 + r * 22}" width="20" height="12" rx="2" fill="#fff" stroke="#86efac" stroke-width="0.9" />`;
+        }
+        return s;
+      };
+
+      wrap.innerHTML = `
+        <svg class="fp-svg" viewBox="0 0 900 450" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="dotShadow" x="-40%" y="-40%" width="180%" height="180%">
+              <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#0f172a" flood-opacity="0.22" />
+            </filter>
+          </defs>
+          <rect x="16" y="10" width="868" height="428" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+
+          <rect x="176" y="18" width="46" height="44" rx="4" fill="#ffe4e6" stroke="#fb7185" stroke-width="1.2" />
+          <line x1="184" y1="18" x2="184" y2="62" stroke="#fb7185" stroke-width="0.9" />
+          <line x1="194" y1="18" x2="194" y2="62" stroke="#fb7185" stroke-width="0.9" />
+          <line x1="204" y1="18" x2="204" y2="62" stroke="#fb7185" stroke-width="0.9" />
+          <line x1="214" y1="18" x2="214" y2="62" stroke="#fb7185" stroke-width="0.9" />
+          <text x="199" y="14" font-size="10" font-weight="700" fill="#64748b" text-anchor="middle">무대 계단</text>
+
+          <rect x="224" y="18" width="486" height="48" rx="8" class="aud-stage" />
+          <text x="467" y="49" font-size="20" font-weight="900" fill="#881337" text-anchor="middle">무 대</text>
+
+          <rect x="224" y="70" width="486" height="30" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-dasharray="4 3" />
+          <text x="467" y="89" font-size="11.5" font-weight="600" fill="#64748b" text-anchor="middle">무대 앞 2~3m 비워 두기 (앉거나 서지 않음)</text>
+
+          <rect x="28" y="64" width="136" height="58" rx="8" fill="#fefce8" stroke="#eab308" stroke-width="1.4" />
+          <text x="96" y="81" font-size="11" font-weight="800" fill="#854d0e" text-anchor="middle">공연자 대기 구역</text>
+          <text x="96" y="95" font-size="9.5" fill="#a16207" text-anchor="middle">(다음 두 팀 대기)</text>
+          <path d="M 148 68 L 173 48" stroke="#eab308" stroke-width="2" stroke-dasharray="4 3" />
+
+          <text x="303" y="126" font-size="15" font-weight="800" fill="#c2410c" text-anchor="middle">2학년 (174명)</text>
+          <text x="667" y="126" font-size="15" font-weight="800" fill="#1d4ed8" text-anchor="middle">1학년 (164명)</text>
+
+          <g>
+            <rect x="28" y="144" width="32" height="210" rx="6" class="aud-teacher" />
+            ${buildTeacherDesks(28)}
+            <text x="44" y="138" font-size="11" font-weight="800" fill="#15803d" text-anchor="middle">교사석</text>
+            <rect x="842" y="144" width="32" height="210" rx="6" class="aud-teacher" />
+            ${buildTeacherDesks(842)}
+            <text x="858" y="138" font-size="11" font-weight="800" fill="#15803d" text-anchor="middle">교사석</text>
+          </g>
+
+          ${g2Svg}
+          ${g1Svg}
+
+          <text x="104" y="275" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle" transform="rotate(-90 104 275)">공연자 이동 통로</text>
+          <line x1="124" y1="130" x2="124" y2="375" stroke="#eab308" stroke-width="2" stroke-dasharray="5 4" />
+          <text x="486" y="270" font-size="11.5" font-weight="700" fill="#64748b" text-anchor="middle" transform="rotate(-90 486 270)">가운데 통로</text>
+          <text x="486" y="422" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle">뒤쪽 통로</text>
+          <text x="891" y="255" font-size="10.5" font-weight="700" fill="#2563eb" text-anchor="middle" transform="rotate(90 891 255)">운동장 쪽 창문</text>
+
+          <rect x="6" y="388" width="44" height="26" rx="6" fill="#1e1b4b" />
+          <text x="28" y="405" font-size="11.5" font-weight="800" fill="#fde68a" text-anchor="middle">입구</text>
+          <path d="M 56 401 L 92 401 M 84 395 L 92 401 L 84 407" stroke="#1e1b4b" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+
+          <!-- 진행·안전요원 위치 표시 (이름 비표시, 색상 구분) -->
+          <g filter="url(#dotShadow)">
+            <!-- 공연 진행 요원 (보라) -->
+            <circle cx="72" cy="109" r="7.5" fill="#9333ea" stroke="#ffffff" stroke-width="2" />
+            <circle cx="120" cy="109" r="7.5" fill="#9333ea" stroke="#ffffff" stroke-width="2" />
+            <!-- 2학년 안전요원 (주황) -->
+            <circle cx="124" cy="182" r="7.5" fill="#ea580c" stroke="#ffffff" stroke-width="2" />
+            <circle cx="112" cy="368" r="7.5" fill="#ea580c" stroke="#ffffff" stroke-width="2" />
+            <!-- 1학년 안전요원 (초록) -->
+            <circle cx="236" cy="396" r="7.5" fill="#16a34a" stroke="#ffffff" stroke-width="2" />
+            <circle cx="372" cy="396" r="7.5" fill="#16a34a" stroke="#ffffff" stroke-width="2" />
+            <circle cx="486" cy="204" r="7.5" fill="#16a34a" stroke="#ffffff" stroke-width="2" />
+            <circle cx="486" cy="322" r="7.5" fill="#16a34a" stroke="#ffffff" stroke-width="2" />
+            <circle cx="600" cy="396" r="7.5" fill="#16a34a" stroke="#ffffff" stroke-width="2" />
+            <circle cx="736" cy="396" r="7.5" fill="#16a34a" stroke="#ffffff" stroke-width="2" />
+            <circle cx="830" cy="196" r="7.5" fill="#16a34a" stroke="#ffffff" stroke-width="2" />
+            <circle cx="830" cy="264" r="7.5" fill="#16a34a" stroke="#ffffff" stroke-width="2" />
+            <circle cx="830" cy="332" r="7.5" fill="#16a34a" stroke="#ffffff" stroke-width="2" />
+          </g>
+        </svg>
+      `;
+    }
+
+    // ===== EVENTS =====
+    document.querySelectorAll('.header-nav .nav-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentTab = btn.dataset.tab;
+        document.querySelectorAll('.header-nav .nav-btn').forEach(b => b.classList.toggle('active', b === btn));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === `tab-${currentTab}`));
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        if (currentTab === 'floormap') renderMainFloorMap();
+        if (currentTab === 'program') renderProgram();
+        if (currentTab === 'auditorium') renderAuditorium();
+      });
+    });
+
+    document.getElementById('boothSearch').addEventListener('input', e => {
+      currentSearch = e.target.value;
+      renderBooths();
+    });
+
+    document.getElementById('boothFilterChips').addEventListener('click', e => {
+      const chip = e.target.closest('.chip');
+      if (!chip) return;
+      currentBoothFilter = chip.dataset.filter;
+      document.querySelectorAll('#boothFilterChips .chip').forEach(c => c.classList.toggle('active', c === chip));
+      renderBooths();
+    });
+
+    // Two-step inline stamp reset (no browser confirm dialog)
+    document.getElementById('stampResetBtn').addEventListener('click', e => {
+      const btn = e.currentTarget;
+      if (visitedIds.size === 0) return;
+      if (!btn.classList.contains('confirm')) {
+        btn.classList.add('confirm');
+        btn.textContent = '다시 누르면 삭제';
+        clearTimeout(resetConfirmTimer);
+        resetConfirmTimer = setTimeout(() => {
+          btn.classList.remove('confirm');
+          btn.textContent = '초기화';
+        }, 3000);
+      } else {
+        visitedIds.clear();
+        saveStamps();
+        clearTimeout(resetConfirmTimer);
+        btn.classList.remove('confirm');
+        btn.textContent = '초기화';
+        renderBooths();
+        renderMainFloorMap();
+      }
+    });
+
+    document.getElementById('floorTabs').addEventListener('click', e => {
+      const tab = e.target.closest('.floor-tab');
+      if (!tab) return;
+      currentMapFloor = Number(tab.dataset.floor);
+      const firstOnFloor = BOOTHS.find(b => b.floor === currentMapFloor);
+      selectedMapBoothId = firstOnFloor ? firstOnFloor.id : null;
+      renderMainFloorMap();
+    });
+
+    document.getElementById('floorBoothQuickSelect').addEventListener('change', e => {
+      const id = Number(e.target.value);
+      selectedMapBoothId = id;
+      renderMainFloorMap();
+      setTimeout(() => {
+        scrollViewportToBooth(document.getElementById('mainSvgViewport'), document.getElementById('mainSvgInner'), currentMapFloor, id);
+      }, 40);
+    });
+
+    document.getElementById('mainMapZoom').addEventListener('click', e => {
+      const btn = e.target.closest('.zoom-btn');
+      if (!btn) return;
+      mainMapZoom = Number(btn.dataset.zoom);
+      document.querySelectorAll('#mainMapZoom .zoom-btn').forEach(b => b.classList.toggle('active', b === btn));
+      renderMainFloorMap();
+    });
+
+    document.getElementById('modalMapZoom').addEventListener('click', e => {
+      const btn = e.target.closest('.zoom-btn');
+      if (!btn) return;
+      modalMapZoom = Number(btn.dataset.zoom);
+      document.querySelectorAll('#modalMapZoom .zoom-btn').forEach(b => b.classList.toggle('active', b === btn));
+      const inner = document.getElementById('modalSvgInner');
+      inner.classList.toggle('zoomed', modalMapZoom === 130);
+      if (modalBoothId) {
+        const b = BOOTHS.find(x => x.id === modalBoothId);
+        if (b) scrollViewportToBooth(document.getElementById('modalSvgViewport'), inner, b.floor, b.id);
+      }
+    });
+
+    document.getElementById('closeModalBtn').addEventListener('click', closeLocationModal);
+    document.getElementById('locationModal').addEventListener('click', e => {
+      if (e.target.id === 'locationModal') closeLocationModal();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && document.getElementById('locationModal').classList.contains('open')) {
+        closeLocationModal();
+      }
+    });
+
+    document.getElementById('modalStampBtn').addEventListener('click', () => {
+      if (modalBoothId) toggleStamp(modalBoothId);
+    });
+    document.getElementById('modalOpenFullMapBtn').addEventListener('click', () => {
+      if (!modalBoothId) return;
+      const b = BOOTHS.find(x => x.id === modalBoothId);
+      if (!b) return;
+      currentMapFloor = b.floor;
+      selectedMapBoothId = b.id;
+      closeLocationModal();
+      document.querySelector('.header-nav .nav-btn[data-tab="floormap"]').click();
+      setTimeout(() => {
+        scrollViewportToBooth(document.getElementById('mainSvgViewport'), document.getElementById('mainSvgInner'), b.floor, b.id);
+      }, 80);
+    });
+
+    // ===== INIT =====
+    renderSchedule();
+    renderBooths();
+    renderMainFloorMap();
+    renderProgram();
+    renderAuditorium();
+  </script>
+</body>
+</html>
